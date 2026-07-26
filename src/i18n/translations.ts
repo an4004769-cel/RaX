@@ -1,6 +1,62 @@
 export type Language = "en" | "ar";
 
-export const translations = {
+export interface TranslationShape {
+  nav: {
+    home: string;
+    work: string;
+    resume: string;
+    sayHi: string;
+  };
+  hero: {
+    collection: string;
+    brand: string;
+    roles: string[];
+    // {role} gets replaced by the animated rotating word
+    sentenceTemplate: string;
+    description: string;
+    seeWorks: string;
+    reachOut: string;
+    scroll: string;
+  };
+  selectedWorks: {
+    label: string;
+    titlePrefix: string;
+    titleHighlight: string;
+    description: string;
+    viewAll: string;
+  };
+  explorations: {
+    label: string;
+    titlePrefix: string;
+    titleHighlight: string;
+    description: string;
+    cta: string;
+  };
+  resume: {
+    label: string;
+    brand: string;
+    statements: string[];
+  };
+  work: {
+    label: string;
+    title: string;
+  };
+  contact: {
+    marqueeText: string;
+    label: string;
+    title: string;
+    email: string;
+    phones: string[];
+    socials: {
+      facebook: string;
+      instagram: string;
+      tiktok: string;
+      whatsapp: string;
+    };
+  };
+}
+
+export const translations: Record<Language, TranslationShape> = {
   en: {
     nav: {
       home: "Home",
@@ -12,7 +68,6 @@ export const translations = {
       collection: "COLLECTION '26",
       brand: "RaX",
       roles: ["Rebel", "Dream", "Sound", "Style"],
-      // {role} gets replaced by the animated rotating word
       sentenceTemplate: "A {role} deserves a t-shirt that speaks for it.",
       description:
         "Designing seamless digital interactions by focusing on the unique nuances which bring systems to life.",
@@ -53,7 +108,7 @@ export const translations = {
       marqueeText: "BUILDING THE FUTURE • ",
       label: "Get in touch",
       title: "Let's build something together",
-      email: "rax608168@gmail.com",
+      email: "hello@michaelsmith.com",
       phones: ["01227101754", "01280377285"],
       socials: {
         facebook: "Facebook",
@@ -113,7 +168,7 @@ export const translations = {
       marqueeText: "نبني المستقبل • ",
       label: "تواصل معنا",
       title: "يلا نبني حاجة سوا",
-      email: "rax608168@gmail.com",
+      email: "hello@michaelsmith.com",
       phones: ["01227101754", "01280377285"],
       socials: {
         facebook: "فيسبوك",
@@ -123,4 +178,4 @@ export const translations = {
       },
     },
   },
-} as const;
+};

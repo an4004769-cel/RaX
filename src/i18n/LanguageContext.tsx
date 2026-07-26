@@ -5,13 +5,13 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { translations, type Language } from "./translations";
+import { translations, type Language, type TranslationShape } from "./translations";
 
 interface LanguageContextValue {
   lang: Language;
   dir: "ltr" | "rtl";
   toggleLang: () => void;
-  t: typeof translations["en"];
+  t: TranslationShape;
 }
 
 const LanguageContext = createContext<LanguageContextValue | undefined>(
