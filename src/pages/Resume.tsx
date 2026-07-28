@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Contact from "@/components/Contact";
+import Seo from "@/components/Seo";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 export default function Resume() {
@@ -7,6 +8,7 @@ export default function Resume() {
 
   return (
     <div className="bg-bg text-text-primary min-h-screen">
+      <Seo title={`${t.resume.label} · RaX`} description={t.hero.description} />
       <Navbar />
       <div className="pt-32 md:pt-40 pb-24 px-6 md:px-10 lg:px-16 max-w-[900px] mx-auto">
         <span className="text-xs text-muted uppercase tracking-[0.3em]">

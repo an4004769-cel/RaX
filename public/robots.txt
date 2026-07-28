@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ra-x.vercel.app/sitemap.xml

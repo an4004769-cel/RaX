@@ -12,15 +12,15 @@ interface Item {
 }
 
 const COLUMN_A: Item[] = [
-  { id: "explore-1", image: "Picture/1.png", rotate: -3 },
-  { id: "explore-2", image: "Picture/2.jpg", rotate: 2 },
-  { id: "explore-3", image: "Picture/3.jpg", rotate: -1.5 },
+  { id: "explore-1", image: "/Picture/1.png", rotate: -3 },
+  { id: "explore-2", image: "/Picture/2.jpg", rotate: 2 },
+  { id: "explore-3", image: "/Picture/3.jpg", rotate: -1.5 },
 ];
 
 const COLUMN_B: Item[] = [
-  { id: "explore-4", image: "Picture/4.jpg", rotate: 3 },
-  { id: "explore-5", image: "Picture/5.png", rotate: -2.5 },
-  { id: "explore-6", image: "Picture/6.jpg", rotate: 1.5 },
+  { id: "explore-4", image: "/Picture/4.jpg", rotate: 3 },
+  { id: "explore-5", image: "/Picture/5.png", rotate: -2.5 },
+  { id: "explore-6", image: "/Picture/6.jpg", rotate: 1.5 },
 ];
 
 export default function Explorations() {
@@ -100,7 +100,7 @@ export default function Explorations() {
           {t.explorations.description}
         </p>
         <a
-          href="https://drive.google.com/drive/folders/1sAGewTtCqNndzMQkvmvMjUKXsG8mM09G?usp=sharing"
+          href="https://dribbble.com"
           target="_blank"
           rel="noreferrer"
           className="group relative inline-flex rounded-full"
@@ -133,7 +133,7 @@ export default function Explorations() {
               >
                 <img
                   src={item.image}
-                  alt=""
+                  alt="RaX t-shirt design exploration"
                   loading="lazy"
                   className="w-full h-full object-cover"
                 />
@@ -151,7 +151,7 @@ export default function Explorations() {
               >
                 <img
                   src={item.image}
-                  alt=""
+                  alt="RaX t-shirt design exploration"
                   loading="lazy"
                   className="w-full h-full object-cover"
                 />

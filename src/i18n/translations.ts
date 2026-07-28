@@ -108,7 +108,7 @@ export const translations: Record<Language, TranslationShape> = {
       marqueeText: "BUILDING THE FUTURE • ",
       label: "Get in touch",
       title: "Let's build something together",
-      email: "hello@michaelsmith.com",
+      email: "rax608168@gmail.com",
       phones: ["01227101754", "01280377285"],
       socials: {
         facebook: "Facebook",
@@ -168,7 +168,7 @@ export const translations: Record<Language, TranslationShape> = {
       marqueeText: "نبني المستقبل • ",
       label: "تواصل معنا",
       title: "يلا نبني حاجة سوا",
-      email: "hello@michaelsmith.com",
+      email: "rax608168@gmail.com",
       phones: ["01227101754", "01280377285"],
       socials: {
         facebook: "فيسبوك",
