@@ -100,7 +100,7 @@ export default function Explorations() {
           {t.explorations.description}
         </p>
         <a
-          href="https://dribbble.com"
+          href="https://drive.google.com/drive/folders/1sAGewTtCqNndzMQkvmvMjUKXsG8mM09G?usp=sharing"
           target="_blank"
           rel="noreferrer"
           className="group relative inline-flex rounded-full"
